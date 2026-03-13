@@ -10,4 +10,11 @@ public abstract class ElementoMultimedia {
     public String getTitolo() {
         return titolo;
     }
+
+    @Override
+    public String toString() {
+        return "ElementoMultimedia{" +
+                "titolo='" + titolo + '\'' +
+                '}';
+    }
 }
